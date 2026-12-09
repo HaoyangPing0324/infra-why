@@ -1,6 +1,6 @@
 <h1 align="center"><img src="assets/wordmark.png" width="340" alt="infra-why"></h1>
 
-<p align="center">Interview-style questions on AI infrastructure, from hardware and distributed training to LLM inference and serving.<br>Each question has a one-sentence answer in Chinese.</p>
+<p align="center">Interview-style questions on AI infrastructure, from hardware and distributed training to LLM inference and serving.<br>The Q&A chapters are written in Chinese.</p>
 
 <p align="center">
   <a href="#chapters"><img alt="14 chapters" src="https://img.shields.io/badge/chapters-14-486B82"></a>
@@ -29,4 +29,4 @@
 
 ## Contribute a question
 
-Open an issue with a question from an interview or a system you have worked on, or send a pull request to the relevant chapter. Focus on one mechanism and explain it in one sentence. For framework-specific answers, link to the source at the version you describe.
+Open an issue with a question from an interview or a system you have worked on, or send a pull request to the relevant chapter. Focus on one mechanism and explain it concisely. For framework-specific answers, link to the source at the version you describe.
