@@ -1,4 +1,4 @@
-<h1 align="center"><img src="assets/wordmark.png" width="340" alt="Infrafy"></h1>
+<h1 align="center"><img src="assets/wordmark.png" width="340" alt="infra-why"></h1>
 
 <p align="center">Interview-style questions on AI infrastructure, from hardware and distributed training to LLM inference and serving.<br>Each question has a one-sentence answer in Chinese.</p>
 

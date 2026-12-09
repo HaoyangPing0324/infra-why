@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/wordmark.png" width="340" alt="Infrafy"></p>
+<p align="center"><img src="assets/wordmark.png" width="340" alt="infra-why"></p>
 
 <h1 align="center">AI Infra 的十万个为什么</h1>
 
